@@ -10,3 +10,6 @@ Show three main characters followed by Everyone else. Only Actions and Relations
 ## Verified checkpoint | Edition 07
 00c4a84 published. Live signed-in Bonjour Tristesse showed Cécile, Raymond, Anne and Everyone else in both rows, with synopsis, quotes, covers and Podlesson retained. Local Chromium at 375 px passed both bank formats, navigation, answer reveal and edit persistence with Firebase isolated. No live account writes tested.
 New AI instructions request 64 scene-based prompts with answers, six or more What if questions per set of eight. Editorial review found older banks cannot reliably infer counterfactual scenes from recall questions. Keep originals in the expandable archive. Frankenstein has bespoke prompts. Other legacy books use reusable name-based questions until individually edited or replaced. Future priority is book-specific adaptation.
+
+
+14 December 2026 · 1945df5 — Verified source label “Make prompt” on the discussion bank button and its help text. The existing prompt generator and import workflow are unchanged.
