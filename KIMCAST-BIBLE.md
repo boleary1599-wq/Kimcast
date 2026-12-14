@@ -34,3 +34,7 @@ ad40c51 Pages deployment succeeded. Keep the novel dropdown and remove Current b
 
 ## 14 December 2026 · Reading format and gallery
 4fc7ffb Pages deployment succeeded. Make prompt requires four story-arc sections around 50 words each, including ending. Murakami fallback 51/51/48/46. Show five terms and five valid quotations, preserve existing data, require exactly five of each supplied resource on import. Two Gorillaz covers and four international Murakami covers with recent thumbnail retries. Remove repeated slots. Other books use image checks and visual matching where CORS allows. Simulated DOM tests passed for counts, gallery tiles and import. Six source images opened independently. Signed-in browser not verified. Existing unrelated book synopses unchanged.
+
+
+## 14 December 2026 · JSON import recovery
+7895c15 committed and source readback verified. Both import handlers use bounded recovery for BOM, fenced JSON, HTML entities and escaped JSON. Existing validators, confirmation and persistence unchanged. Ten synthetic parsing cases and five rejection cases passed; valid JSON preserved exactly. Editorial limitation: malformed entity-encoded text may decode intentional entity literals. Actual Alchemist payload, signed-in import and live deployment not yet verified.
