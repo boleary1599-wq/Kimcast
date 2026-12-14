@@ -16,3 +16,6 @@ New AI instructions request 64 scene-based prompts with answers, six or more Wha
 
 ## 14 December 2026 · Published and verified
 Masthead scaled to 80% at full width. Make prompt requests exactly 10 vocabulary items and 20 continuous quotations of 5–50 words each. Import checks apply to supplied resources. Existing books show the first 10 terms and in-range quotations, with saved data intact. Chromium tested at 320, 375, 750, 1024 and 1440 px. Four- and five-column question fixtures passed. Quotes of 5 and 50 words passed, 1, 4 and 51 failed as intended. Vocabulary counts of 9, 11 and 30 failed as intended. Firebase isolated. Live f0ff1aa verified in Chrome. Banner 417 to 333 px, Make prompt confirmed both limits. Saved Murakami bank shows 10 terms and zero eligible quotations. Replacement quotations outstanding.
+
+## 14 December 2026 · Murakami import recovery
+The rejected payload had an empty people array. Never package a status message as a bank. Release f0ff1aa1 validateNovel accepted a structural fixture using Tsukuru, Eri, Sara, Everyone else and eight keys. Its checkResources accepted twenty selected English passages checked against published excerpts and quotation sources. These tests do not establish a live import. No saved book changed. Verify the selected title before replacing existing discussion history.
