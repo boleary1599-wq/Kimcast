@@ -13,3 +13,6 @@ New AI instructions request 64 scene-based prompts with answers, six or more Wha
 
 
 14 December 2026 · 1945df5 — Verified source label “Make prompt” on the discussion bank button and its help text. The existing prompt generator and import workflow are unchanged.
+
+## 14 December 2026 · Local verification pending publication
+Masthead scaled to 80% at full width. Make prompt requests exactly 10 vocabulary items and 20 continuous quotations of 5–50 words each. Import checks apply to supplied resources. Existing books show the first 10 terms and in-range quotations, with saved data intact. Chromium tested at 320, 375, 750, 1024 and 1440 px. Four- and five-column question fixtures passed. Quotes of 5 and 50 words passed, 1, 4 and 51 failed as intended. Vocabulary counts of 9, 11 and 30 failed as intended. Firebase isolated. No live deployment verified.
