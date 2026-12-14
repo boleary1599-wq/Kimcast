@@ -25,3 +25,6 @@ The rejected payload had an empty people array. Never package a status message a
 
 ## 14 December 2026 · Duplicate titles
 f423387 GitHub Pages deployment succeeded. Group recognised Murakami variants under one dropdown and Recent Reads title. Preserve separate saved sessions through Current bank and Earlier bank controls. Correct Butter, Convenience Store Woman and Gorillaz: Rise of the Ogre including the stray Then tap C suffix. Node simulated DOM checks passed for duplicate variants, both sessions, recent list and corrected names. Signed-in library not inspected.
+
+## 14 December 2026 · Single selector
+ad40c51 Pages deployment succeeded. Keep the novel dropdown and remove Current bank and Earlier bank controls. Select the canonical entry on refresh, retaining older data without exposing separate versions. Node simulated DOM test passed for selection, deduplication and history retention. Signed-in view unverified.
