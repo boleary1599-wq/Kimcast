@@ -321,8 +321,20 @@ $("copyPrompt").onclick=async()=>{const value=$("aiPrompt").value;try{await navi
 $("closeAI").onclick=()=>$("aiPanel").classList.add("hidden");
 $("importNovel").onclick=()=>{$("importPanel").classList.remove("hidden");$("importPanel").scrollIntoView({behavior:"smooth"})};
 $("chooseFile").onclick=()=>$("importFile").click();
-$("importFile").onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{const raw=JSON.parse(await f.text());importData(raw)}catch(err){alert("Cannot read JSON file: "+err.message)}e.target.value=""};
-$("doImport").onclick=()=>{try{importData(JSON.parse($("importText").value.trim()))}catch(e){alert("Invalid JSON: "+e.message)}};
+function parseImport(input){
+ const queue=[String(input).trim().replace(/^\uFEFF/,"")],seen=new Set();
+ while(queue.length&&seen.size<24){
+ const s=queue.shift();if(seen.has(s))continue;seen.add(s);
+ try{const v=JSON.parse(s);if(v&&typeof v==="object"&&!Array.isArray(v))return v;if(typeof v==="string")queue.push(v.trim());}catch{}
+ const fenced=s.match(/^```(?:json)?\s*\n?([\s\S]*?)\n?```$/i);if(fenced)queue.push(fenced[1].trim());
+ const decoded=s.replace(/&(?:#x([0-9a-f]+)|#([0-9]+)|(quot|apos|amp|lt|gt|nbsp));/gi,(m,h,d,n)=>{if(n)return ({quot:'"',apos:"'",amp:"&",lt:"<",gt:">",nbsp:" "})[n.toLowerCase()];const x=parseInt(h||d,h?16:10);return x<=0x10ffff?String.fromCodePoint(x):m;});if(decoded!==s)queue.push(decoded.trim());
+ if(/\\["nrt]/.test(s)){try{const unwrapped=JSON.parse('"'+s+'"');if(typeof unwrapped==="string")queue.push(unwrapped.trim());}catch{}}
+ if(/^\\?\{/.test(s)&&/\\[{}\[\]]/.test(s))queue.push(s.replace(/\\([{}\[\]])/g,"$1"));
+ }
+ throw Error("Could not recover a JSON object. Copy the complete bank, including its opening and closing braces.");
+}
+$("importFile").onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{const raw=parseImport(await f.text());importData(raw)}catch(err){alert("Cannot read JSON file: "+err.message)}e.target.value=""};
+$("doImport").onclick=()=>{try{importData(parseImport($("importText").value))}catch(e){alert("Invalid JSON: "+e.message)}};
 $("closeImport").onclick=()=>$("importPanel").classList.add("hidden");
 
 $("reset").onclick=()=>{if(!confirm("Clear this novel's discussion trail and checkmarks?"))return;state.sessions[state.selected]={steps:[],status:{}};save();render()};
