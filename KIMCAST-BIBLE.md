@@ -28,3 +28,6 @@ f423387 GitHub Pages deployment succeeded. Group recognised Murakami variants un
 
 ## 14 December 2026 · Single selector
 ad40c51 Pages deployment succeeded. Keep the novel dropdown and remove Current bank and Earlier bank controls. Select the canonical entry on refresh, retaining older data without exposing separate versions. Node simulated DOM test passed for selection, deduplication and history retention. Signed-in view unverified.
+
+## 14 December 2026 · Reading resources
+5c90bd1 Pages deployment successful. Prompt synopses now 150–200 words. Published title Colorless Tsukuru Tazaki and His Years of Pilgrimage. Show 158-word summary when missing or above 200 words for this book, supplement fewer than five eligible quotes from eight checked passages, show four cover candidates immediately and retry recent thumbnail failures. Saved resources remain intact. Node simulated DOM checks passed. Publisher and Vulkan images opened directly, two other photo links unconfirmed. Signed-in display unverified.
